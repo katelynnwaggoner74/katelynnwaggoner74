@@ -34,9 +34,20 @@ Welcome to my GitHub! I'm building hands-on experience in cybersecurity, securit
 
 ### 🛡️ Home SOC Lab (In Progress)
 
-A hands-on cybersecurity lab designed to develop practical skills in security monitoring, log analysis, threat detection, and incident investigation.
+A hands-on Security Operations Center (SOC) lab focused on developing practical cybersecurity skills through real-world security scenarios.
 
-This project documents my lab setup, configurations, troubleshooting, and lessons learned.
+**Areas of Focus:**
+- Linux administration
+- System hardening
+- Network security
+- Security Information and Event Management (SIEM)
+- Log analysis and security monitoring
+- Threat detection
+- Incident response
+
+This project documents my lab setup, configurations, troubleshooting, security investigations, and lessons learned as the lab develops.
+
+🔗 [View Project](https://github.com/katelynnwaggoner74/soc-home-lab)
 
 
 ## 📂 Programming Projects
